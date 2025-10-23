@@ -636,5 +636,5 @@ namespace fasl_8_tamrin_ha
 
             return hash;
         }
-    }
+    }//dd
 }
